@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# Q-table files
+*.pkl
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+venv/
